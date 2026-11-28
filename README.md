@@ -1,6 +1,4 @@
-#nRF52840 Lora Aprs Tracker - Digipeater - Aprs Mesaj - WX istasyon - Telemetri - Hepsi Bir Arada 
-
-# TA1FM nrf52 Lora Aprs Tracker, Digipeater, Aprs Mesajlaşma, WX istasyon, Telemetri
+# TA1FM nrf52 Lora Aprs Tracker, Digipeater, Aprs Mesajlaşma, WX istasyon, Telemetri - Hepsi Bir Arada 
 ##Güncel Kararlı Sürüm v1.3.1 - 28.11.2026
 
 ** [ v1.3.1 SON sürümünü indir](https://github.com/TA1FM/TA1FM-nrf52-Aprs-Tracker/releases/tag/v1.3.1)**
