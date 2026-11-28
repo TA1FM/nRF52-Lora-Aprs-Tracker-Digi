@@ -12,7 +12,7 @@
 
 ## 📡 Güncel kararlı sürüm: v1.3.0 STABLE — 24 Kasım 2026
 
-**[📦 v1.3.0 STABLE sürümünü indir](https://github.com/TA1FM/TA1FM-nrf52-Aprs-Tracker/releases/tag/v1.3.0)** · [Sürüm notları](./RELEASE_NOTES_V1_3_0_STABLE.md)
+**[📦 v1.3.0 STABLE sürümünü indir](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.0)** · [Sürüm notları](./RELEASE_NOTES_V1_3_0_STABLE.md)
 
 **Firmware dosyaları GitHub Releases → Assets bölümünde:**  `TA1FM_nrf52_Tracker_v1.3.0_STABLE.ino.uf2`, `TA1FM_nrf52_Tracker_v1.3.0_STABLE.ino.zip` (BLE DFU paketi). **ZIP dosyasını UF2 sürücüsüne kopyalamayın.**
 
