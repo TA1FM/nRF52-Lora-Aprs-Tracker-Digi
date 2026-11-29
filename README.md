@@ -65,11 +65,8 @@ Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır.
 
 [![TA1FM nRF52 Tracker wiring diagram](images/TA1FM%20nRF52%20Tracker%20Ba%C4%9Flant%C4%B1%20%C5%9Eemas%C4%B1.png)](images/TA1FM%20nRF52%20Tracker%20Ba%C4%9Flant%C4%B1%20%C5%9Eemas%C4%B1.png)
 
-The DIY diagram is a reference only; verify actual PCB revision, RF switch, TCXO, power design and GPIO. See [pin guide and fakeTec V4 compatibility caveats](./PIN_BAGLANTILARI_TR.md#faketec-v4-pcb-uyumlulugu-ve-diy-kurulum). Original PCB project: [gargomoma/fakeTec_pcb](https://github.com/gargomoma/fakeTec_pcb); TA1FM does not own the third-party design.
+Bu kendin yap şeması yalnızca referans amaçlıdır; gerçek PCB revizyonunu, RF anahtarını, TCXO'yu, güç tasarımını ve GPIO'yu doğrulayın. [Pin kılavuzuna ve fakeTec V4 uyumluluk uyarılarına bakın](./PIN_BAGLANTILARI_TR.md#faketec-v4-pcb-uyumlulugu-ve-diy-kurulum). Original PCB project: [Orijinal PCB projesi:](https://github.com/gargomoma/fakeTec_pcb); . Orijinal PCB projesi: gargomoma/fakeTec_pcb
 
-## Archived releases / Eski sürümler
-
-Older V0.9.x, V1.0 and V1.1 documentation is kept in Git history and archived directories; use the current installation and user guides above for v1.3.0.
 
 **73 de TA1FM 📡**
 
