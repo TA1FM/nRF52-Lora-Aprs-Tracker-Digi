@@ -74,15 +74,15 @@ Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır.
 | ADC Measurement Voltage | 3.0 V |
 | Voltage Divider Factor | 1.73 |
 
-**Voltage Divider Resistor Combinations (Examples)**
+**Voltaj bölücü Direnç katsayısı)**
 
-| Upper Resistor (R1) | Lower Resistor (R2) | Divider Factor |
+| Üst Resistor (R1) | Alt Resistor (R2) | Bölücü Katsayısı |
 |---:|---:|---:|
 | 73 kΩ | 100 kΩ | 1.73 |
 | 36.5 kΩ | 50 kΩ | 1.73 |
 | 24 kΩ | 33 kΩ | 1.73 |
 
-**Note:** Resistor values are example combinations calculated for a divider factor of 1.73. Actual PCB resistor values have not yet been physically verified. The factor may also include calibration correction.
+**Not:** Direnç değerleri, 1,73'lük bir bölme faktörü için hesaplanan örnek kombinasyonlardır. 
 
 Bu kendin yap şeması yalnızca referans amaçlıdır; gerçek PCB revizyonunu, RF anahtarını, TCXO'yu, güç tasarımını ve GPIO'yu doğrulayın. [Pin kılavuzuna ve fakeTec V4 uyumluluk uyarılarına bakın](./PIN_BAGLANTILARI_TR.md#faketec-v4-pcb-uyumlulugu-ve-diy-kurulum). Original PCB project: [Orijinal PCB projesi:](https://github.com/gargomoma/fakeTec_pcb); . Orijinal PCB projesi: gargomoma/fakeTec_pcb
 
