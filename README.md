@@ -2,7 +2,7 @@
 ##Güncel Kararlı Sürüm v1.3.1 - 28.11.2026
 
 ** [ v1.3.1 SON sürümünü indir](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.1)**
-** [TA1FM v1.3.x birleşik kontrol panelini aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/BETA/TA1FM_Tracker_Control_Panel_v1.3.0_BETA2.html)**
+** [v1.3.x Birleşik Kontrol Panelini Aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/BETA/TA1FM_Tracker_Control_Panel_v1.3.0_BETA2.html)**
 
 ## 🚀 Önceki versiyonlardaki özelliklere ilave edilen Başlıca Özellikler
 ## Oled Ekran ve  Lora Chip Seçimi Desteği!
