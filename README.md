@@ -74,7 +74,7 @@ Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır.
 | ADC Measurement Voltage | 3.0 V |
 | Voltage Divider Factor | 1.73 |
 
-**Voltaj bölücü Direnç katsayısı)**
+**Voltaj bölücü Direnç **
 
 | Üst Resistor (R1) | Alt Resistor (R2) | Bölücü Katsayısı |
 |---:|---:|---:|
