@@ -49,13 +49,13 @@ Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır.
 
 ## 📸 Fotoğraflar / Photos
 
-### Tamamlanmış Tracker / Finished tracker
+### Tamamlanmış Minimesh Tracker / Finished tracker
 
 <p align="center"><img src="images/minimesh2.jpg" width="320" alt="TA1FM LoRa APRS Tracker"></p>
 
 ### Hardware / Donanım
 
-| MiniMesh kartı | Cihazın içi |
+| MicroMesh kartı | Minimesh İç Görünüm|
 |:---:|:---:|
 | <img src="images/deeplabstudio_micromesh_kart.jpg" width="340"> | <img src="images/minimesh1.jpg" width="340"> |
 
