@@ -84,7 +84,7 @@ Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır.
 
 **Not:** Direnç değerleri, 1,73'lük bir bölme faktörü için hesaplanan örnek kombinasyonlardır. 
 
-Bu kendin yap şeması yalnızca referans amaçlıdır; gerçek PCB revizyonunu, RF anahtarını, TCXO'yu, güç tasarımını ve GPIO'yu doğrulayın. [Pin kılavuzuna ve fakeTec V4 uyumluluk uyarılarına bakın](./PIN_BAGLANTILARI_TR.md#faketec-v4-pcb-uyumlulugu-ve-diy-kurulum). Original PCB project: [Orijinal PCB projesi:](https://github.com/gargomoma/fakeTec_pcb); . Orijinal PCB projesi: gargomoma/fakeTec_pcb
+Bu kendin yap şeması yalnızca referans amaçlıdır; gerçek PCB revizyonunu, RF anahtarını, TCXO'yu, güç tasarımını ve GPIO'yu doğrulayın. Faketec PCB V3 , V4, V5 ile uyumludur
 
 
 **73 de TA1FM 📡**
