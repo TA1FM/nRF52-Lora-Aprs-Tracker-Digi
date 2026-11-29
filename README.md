@@ -64,6 +64,25 @@ Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır.
 ### Pro Micro DIY wiring / Bağlantı şeması
 
 [![TA1FM nRF52 Tracker wiring diagram](images/TA1FM%20nRF52%20Tracker%20Ba%C4%9Flant%C4%B1%20%C5%9Eemas%C4%B1.png)](images/TA1FM%20nRF52%20Tracker%20Ba%C4%9Flant%C4%B1%20%C5%9Eemas%C4%B1.png)
+### Battery Voltage Measurement
+
+| Parameter | Value |
+|---|---|
+| ADC Pin | `P0.31` |
+| GPIO Definition | `VBAT_PIN = 31` |
+| ADC Resolution | 12-bit (0–4095) |
+| ADC Measurement Voltage | 3.0 V |
+| Voltage Divider Factor | 1.73 |
+
+**Voltage Divider Resistor Combinations (Examples)**
+
+| Upper Resistor (R1) | Lower Resistor (R2) | Divider Factor |
+|---:|---:|---:|
+| 73 kΩ | 100 kΩ | 1.73 |
+| 36.5 kΩ | 50 kΩ | 1.73 |
+| 17.3 kΩ | 23.7 kΩ | 1.73 |
+
+**Note:** Resistor values are example combinations calculated for a divider factor of 1.73. Actual PCB resistor values have not yet been physically verified. The factor may also include calibration correction.
 
 Bu kendin yap şeması yalnızca referans amaçlıdır; gerçek PCB revizyonunu, RF anahtarını, TCXO'yu, güç tasarımını ve GPIO'yu doğrulayın. [Pin kılavuzuna ve fakeTec V4 uyumluluk uyarılarına bakın](./PIN_BAGLANTILARI_TR.md#faketec-v4-pcb-uyumlulugu-ve-diy-kurulum). Original PCB project: [Orijinal PCB projesi:](https://github.com/gargomoma/fakeTec_pcb); . Orijinal PCB projesi: gargomoma/fakeTec_pcb
 
