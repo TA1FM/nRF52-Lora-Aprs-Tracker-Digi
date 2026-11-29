@@ -80,7 +80,7 @@ Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır.
 |---:|---:|---:|
 | 73 kΩ | 100 kΩ | 1.73 |
 | 36.5 kΩ | 50 kΩ | 1.73 |
-| 17.3 kΩ | 23.7 kΩ | 1.73 |
+| 24 kΩ | 33 kΩ | 1.73 |
 
 **Note:** Resistor values are example combinations calculated for a divider factor of 1.73. Actual PCB resistor values have not yet been physically verified. The factor may also include calibration correction.
 
