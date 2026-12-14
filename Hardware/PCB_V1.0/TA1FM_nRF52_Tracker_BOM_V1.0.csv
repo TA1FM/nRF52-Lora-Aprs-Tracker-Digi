@@ -1,0 +1,18 @@
+﻿Ref.,Adet / Qty,Parça (TR),Part (EN),Değer / Spec,Footprint,Üretici / Mfr.,Model / MPN,LCSC,Kaynak / Source,Not / Note
+BUZZER1,1,Aktif buzzer,Active buzzer,"3 V, 2.7 kHz, Ø9 mm, THT",BUZ-TH_BD9.0-P5.00-D0.6-FD,INGHAi,GMD0955YB-3V2700,C252933,https://www.lcsc.com/product-detail/C252933.html,Kullanıcı devreyi test etti; GPIO yükü ayrıca doğrulanmalı. / User tested circuit; verify GPIO loading.
+C1,1,Elektrolitik kondansatör,Electrolytic capacitor,"10 µF, THT",CAP-TH_BD6.3-P2.50-D0.5-FD-H11.5,,,,,Polarite ve gerilim değerini kontrol et. / Check polarity and voltage rating.
+C2,1,Kondansatör,Capacitor,"100 nF, THT, 5.08 mm",CAP-TH_L4.9-W3.7-P5.08-D0.5,,,,,Footprint ölçülerine uygun seç. / Match footprint.
+CN1,1,Batarya giriş soketi,Battery input connector,"JST XH, 2 pin, 2.50 mm",CONN-TH_B2B-XH-A-LF-SN,JST,B2B-XH-A(LF)(SN),C158012,https://www.lcsc.com/product-detail/C158012.html,BAT IN; polariteyi kontrol et. / Verify polarity.
+CN2,1,5 V giriş soketi,5 V input connector,"JST XH, 2 pin, 2.50 mm",CONN-TH_B2B-XH-A-LF-SN,JST,B2B-XH-A(LF)(SN),C158012,https://www.lcsc.com/product-detail/C158012.html,5V IN; polariteyi kontrol et. / Verify polarity.
+H1,1,Ön OLED soketi,Front OLED header,"1×4, 2.54 mm, THT",HDR-TH_4P-P2.54-V-M,Ckmtw,B-2100S04P-A110,C124378,https://www.lcsc.com/product-detail/C124378.html,OLED1; ekran modülü ayrı. / Display sold separately.
+H2,1,BME280 soketi,BME280 header,"1×4, 2.54 mm, THT",HDR-TH_4P-P2.54-V-M,Ckmtw,B-2100S04P-A110,C124378,https://www.lcsc.com/product-detail/C124378.html,Sensör modülü ayrı. / Sensor module separate.
+H3,1,NEO-6M GPS kartı,NEO-6M GPS breakout,"GY-NEO6MV2, 4 pin",GY-NEO6MV2,,GY-NEO6MV2,,,Eski header kodu kaldırıldı; gerçek modül ölçüsü ve pin sırası kontrol edilmeli. / Verify actual board dimensions and pinout.
+H4,1,Arka OLED soketi,Rear OLED header,"1×4, 2.54 mm, THT",HDR-TH_4P-P2.54-V-M,Ckmtw,B-2100S04P-A110,C124378,https://www.lcsc.com/product-detail/C124378.html,OLED2; ekran için alternatif montaj. / Alternative display position.
+R1,1,Batarya ölçüm direnci,Battery sense resistor,"1 MΩ (teyit / verify), THT",R_AXIAL-0.4,,,,,Önceki tasarım değeri; son şematikte teyit et. / From earlier design; confirm final schematic.
+R2,1,Batarya ölçüm direnci,Battery sense resistor,"1.5 MΩ (teyit / verify), THT",R_AXIAL-0.4,,,,,Önceki tasarım değeri; son şematikte teyit et. / From earlier design; confirm final schematic.
+RF1,1,SMA anten konnektörü,SMA antenna connector,"Yatay / right-angle, THT",ANT-TH_KH-SMA-K513-G,kinghelm,KH-SMA-K513-G,C411575,https://www.lcsc.com/product-detail/C411575.html,433.775 MHz uygulaması. / 433.775 MHz application.
+SW1,1,USER butonu,USER pushbutton,"6×6×4.5 mm, THT, NO",KEY-TH_4P-L6.0-W6.0-P3.90-LS6.5,,,,,4 bacak; footprint ve yükseklik kontrolü. / Check footprint and height.
+SW2,1,RESET butonu,RESET pushbutton,"2 pin, THT, NO",KEY-TH_2P-L6.0-W3.5-P6.50,XKB Connection,TC-1101T-B-A-B,C500069,https://www.lcsc.com/product-detail/C500069.html,Footprint ile mekanik uyumu kontrol et. / Verify mechanical fit.
+U1,1,nRF52840 geliştirme kartı,nRF52840 development board,"Pro Micro SuperMini, özel footprint / custom footprint",TA1FM_nRF52840_ProMicro,,,,,Kartın pin dizilimi ve ölçülerini doğrula. / Verify module pinout and dimensions.
+U2,1,LoRa RF modülü,LoRa RF module,"Ra-01S, 433 MHz band, SMD",COMM-SMD_RA-01S,Ai-Thinker,Ra-01S,C724871,https://www.lcsc.com/product-detail/C724871.html,Modül revizyonu ve RF switch bağlantısı kontrol edilmeli. / Check module revision and RF switch wiring.
+U3,1,Açma/kapama anahtarı,ON/OFF slide switch,"Yandan sürgülü / side-actuated, THT",SW-TH_SS12D03G4,YIZHI,SS12D03G4,C50377168,https://www.lcsc.com/product-detail/C50377168.html,Ortak pin ve mekanik uyumu kontrol et. / Verify COM pin and fit.
