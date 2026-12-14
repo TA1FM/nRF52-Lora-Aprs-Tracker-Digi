@@ -10,6 +10,8 @@ Kendi cihazını yapmak isteyen amatör telsizciler için 70 × 45 mm, iki katma
 
 A two-layer PCB design for amateur radio builders, with Gerber fabrication files, schematic, BOM and assembly notes in Turkish and English.
 
+<p align="center"><img src="Hardware/PCB_V1.0/pcb1.png" width="350" alt="PCB layout 1"> <img src="Hardware/PCB_V1.0/pcb2.png" width="350" alt="PCB layout 2"></p>
+
 <p align="center"><img src="Hardware/PCB_V1.0/pcb_3d_1.png" width="350" alt="PCB 3D view 1"><img src="Hardware/PCB_V1.0/pcb_3d_2.png" width="350" alt="PCB 3D view 2"></p>
 
 **[📁 PCB V1.0 — Donanım dosyaları / Hardware files](./Hardware/PCB_V1.0/)**
