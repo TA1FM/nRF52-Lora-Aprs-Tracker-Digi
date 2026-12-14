@@ -2,6 +2,8 @@
 
 [Türkçe](#türkçe) | [English](#english)
 
+<p align="center"><img src="pcb1.png" width="350" alt="PCB layout 1"> <img src="pcb2.png" width="350" alt="PCB layout 2"></p>
+
 ![PCB 3D view 1](pcb_3d_1.png)
 ![PCB 3D view 2](pcb_3d_2.png)
 
