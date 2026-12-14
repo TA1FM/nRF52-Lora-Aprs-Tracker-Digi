@@ -4,21 +4,6 @@
 ** [ v1.3.1 SON sürümünü indir](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.1)**
 ** [v1.3.x Birleşik Kontrol Panelini Aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/BETA/TA1FM_Tracker_Control_Panel_v1.3.0_BETA2.html)**
 
-## 🛠️ TA1FM nRF52 LoRa APRS Tracker & Digi — PCB V1.0
-
-Kendi cihazını yapmak isteyen amatör telsizciler için 70 × 45 mm, iki katmanlı PCB tasarımı yayınlanmıştır. nRF52840 Pro Micro SuperMini, Ra-01S LoRa, NEO-6M GPS, BME280 ve ön/arka OLED montaj seçenekleri için hazırlanmıştır.
-
-A two-layer PCB design for amateur radio builders, with Gerber fabrication files, schematic, BOM and assembly notes in Turkish and English.
-
-<p align="center"><img src="Hardware/PCB_V1.0/pcb1.png" width="350" alt="PCB layout 1"> <img src="Hardware/PCB_V1.0/pcb2.png" width="350" alt="PCB layout 2"></p>
-
-<p align="center"><img src="Hardware/PCB_V1.0/pcb_3d_1.png" width="350" alt="PCB 3D view 1"><img src="Hardware/PCB_V1.0/pcb_3d_2.png" width="350" alt="PCB 3D view 2"></p>
-
-**[📁 PCB V1.0 — Donanım dosyaları / Hardware files](./Hardware/PCB_V1.0/)**
-
-[Gerber ZIP](./Hardware/PCB_V1.0/Gerber_TA1FM_nRF52_Tracker_V1.0.zip) · [Devre şeması / Schematic](./Hardware/PCB_V1.0/SCH_Schematic1_2026-12-14.pdf) · [BOM CSV](./Hardware/PCB_V1.0/TA1FM_nRF52_Tracker_BOM_V1.0.csv) · [BOM Excel](./Hardware/PCB_V1.0/TA1FM_nRF52_Tracker_BOM_V1.0%20%281%29.xlsx)
-
-> **Deneysel donanım / Experimental hardware:** DRC: 0 hata / errors. Bu PCB sürümü henüz fiziksel olarak üretilip test edilmemiştir. / This PCB revision has not yet been physically fabricated or tested. 3D views are illustrative.
 
 ## 🚀 Önceki versiyonlardaki özelliklere ilave edilen Başlıca Özellikler
 ## Oled Ekran ve  Lora Chip Seçimi Desteği!
@@ -62,6 +47,22 @@ Panelin dosya adında **BETA2** bulunması, panelin geliştirme revizyonunu ifad
 ## 📁 Önceki sürümler / Archive
 
 Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır. **Güncel kurulum ve firmware için v1.3.0 Release dosyalarını kullanın.** GitHub tarafından sunulan kaynak arşivi ile BLE DFU ZIP aynı şey değildir.
+
+## 🛠️ TA1FM nRF52 LoRa APRS Tracker & Digi — PCB V1.0
+
+Kendi cihazını yapmak isteyen amatör telsizciler için 70 × 45 mm, iki katmanlı PCB tasarımı yayınlanmıştır. nRF52840 Pro Micro SuperMini, Ra-01S LoRa, NEO-6M GPS, BME280 ve ön/arka OLED montaj seçenekleri için hazırlanmıştır.
+
+A two-layer PCB design for amateur radio builders, with Gerber fabrication files, schematic, BOM and assembly notes in Turkish and English.
+
+<p align="center"><img src="Hardware/PCB_V1.0/pcb1.png" width="350" alt="PCB layout 1"> <img src="Hardware/PCB_V1.0/pcb2.png" width="350" alt="PCB layout 2"></p>
+
+<p align="center"><img src="Hardware/PCB_V1.0/pcb_3d_1.png" width="350" alt="PCB 3D view 1"><img src="Hardware/PCB_V1.0/pcb_3d_2.png" width="350" alt="PCB 3D view 2"></p>
+
+**[📁 PCB V1.0 — Donanım dosyaları / Hardware files](./Hardware/PCB_V1.0/)**
+
+[Gerber ZIP](./Hardware/PCB_V1.0/Gerber_TA1FM_nRF52_Tracker_V1.0.zip) · [Devre şeması / Schematic](./Hardware/PCB_V1.0/SCH_Schematic1_2026-12-14.pdf) · [BOM CSV](./Hardware/PCB_V1.0/TA1FM_nRF52_Tracker_BOM_V1.0.csv) · [BOM Excel](./Hardware/PCB_V1.0/TA1FM_nRF52_Tracker_BOM_V1.0%20%281%29.xlsx)
+
+> **Deneysel donanım / Experimental hardware:** DRC: 0 hata / errors. Bu PCB sürümü henüz fiziksel olarak üretilip test edilmemiştir. / This PCB revision has not yet been physically fabricated or tested. 3D views are illustrative.
 
 ## 📸 Fotoğraflar / Photos
 
