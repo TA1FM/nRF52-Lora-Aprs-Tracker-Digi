@@ -12,12 +12,12 @@
 - Park sembolünde APRS overlay desteği: örneğin `confirm parksymbol P>`.
 - BETA5.1 RF hata kurtarma sistemi ve `radio?` teşhis komutu korunur.
 - Sensör durumunu `b` ile sorgulayın; sensör tipi değiştiğinde telemetri kanal tanımlarını `telem defs` ile yeniden gönderin.
-- Bu bir test sürümüdür; v1.3.1 kararlı sürüm korunmaktadır. ZIP dosyasını UF2 sürücüsüne kopyalamayın. BETA5.3 için kontrol paneli uyumluluğu ayrıca doğrulanmalıdır.
+- Bu bir test sürümüdür; v1.3.1 kararlı sürüm korunmaktadır. ZIP dosyasını UF2 sürücüsüne kopyalamayın. BETA5.3 için [güncel USB/BLE panelini](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/) kullanın. Panel doğrulama testleri başarılıdır; fiziksel cihaz testi ayrıca yapılmalıdır.
 
 ## Güncel kararlı sürüm v1.3.1 - 28.11.2026
 
 ** [ v1.3.1 SON sürümünü indir](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.1)**
-** [v1.3.x Birleşik Kontrol Panelini Aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/BETA/TA1FM_Tracker_Control_Panel_v1.3.0_BETA2.html)**
+**[Güncel Birleşik Kontrol Panelini Aç (BETA5.3 uyumlu)](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/)**
 
 
 ## 🚀 Önceki versiyonlardaki özelliklere ilave edilen Başlıca Özellikler
