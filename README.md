@@ -1,5 +1,20 @@
 # TA1FM nrf52 Lora Aprs Tracker, Digipeater, Aprs Mesajlaşma, WX istasyon, Telemetri - Hepsi Bir Arada 
-##Güncel Kararlı Sürüm v1.3.1 - 28.11.2026
+## 🧪 Güncel BETA: v1.3.2 BETA5.3 — 19 Aralık 2026
+
+| Dosya | Kullanım |
+|---|---|
+| [TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.uf2](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.uf2) | USB UF2 bootloader |
+| [TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.zip](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.zip) | Nordic BLE DFU paketi |
+| [TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.hex](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.hex) | Intel HEX — uyumlu programlayıcı ile |
+
+**BETA5.3 yenilikleri:**
+- BME280 / BMP280 otomatik sensör algılama (I2C 0x76 / 0x77). BMP280 ile sıcaklık ve basınç; BME280 ile ayrıca nem. Sensör yoksa pil telemetrisi korunur.
+- Park sembolünde APRS overlay desteği: örneğin `confirm parksymbol P>`.
+- BETA5.1 RF hata kurtarma sistemi ve `radio?` teşhis komutu korunur.
+- Sensör durumunu `b` ile sorgulayın; sensör tipi değiştiğinde telemetri kanal tanımlarını `telem defs` ile yeniden gönderin.
+- Bu bir test sürümüdür; v1.3.1 kararlı sürüm korunmaktadır. ZIP dosyasını UF2 sürücüsüne kopyalamayın. BETA5.3 için kontrol paneli uyumluluğu ayrıca doğrulanmalıdır.
+
+## Güncel kararlı sürüm v1.3.1 - 28.11.2026
 
 ** [ v1.3.1 SON sürümünü indir](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.1)**
 ** [v1.3.x Birleşik Kontrol Panelini Aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/BETA/TA1FM_Tracker_Control_Panel_v1.3.0_BETA2.html)**
@@ -11,7 +26,7 @@
 - **LoRa Chip desteği:** SX1262 ve SX1268 açılışta otomatik tanıma  sürücü seçme ve kaydetme.
 
 
-## 📡 Güncel kararlı sürüm: v1.3.0 STABLE — 24 Kasım 2026
+## 📡 Önceki kararlı sürüm: v1.3.0 STABLE — 24 Kasım 2026
 
 **[📦 v1.3.0 STABLE sürümünü indir](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.0)** · [Sürüm notları](./RELEASE_NOTES_V1_3_0_STABLE.md)
 
@@ -46,7 +61,7 @@ Panelin dosya adında **BETA2** bulunması, panelin geliştirme revizyonunu ifad
 
 ## 📁 Önceki sürümler / Archive
 
-Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır. **Güncel kurulum ve firmware için v1.3.0 Release dosyalarını kullanın.** GitHub tarafından sunulan kaynak arşivi ile BLE DFU ZIP aynı şey değildir.
+Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır. **Kararlı firmware için v1.3.1 Release dosyalarını kullanın; BETA5.3 test dosyaları yukarıdadır.** GitHub tarafından sunulan kaynak arşivi ile BLE DFU ZIP aynı şey değildir.
 
 ## 🛠️ TA1FM nRF52 LoRa APRS Tracker & Digi — PCB V1.0
 
