@@ -2,7 +2,7 @@
 
 ## ✅ Güncel kararlı sürüm: V1.3.2 STABLE — 25 Aralık 2026
 
-**[📦 V1.3.2 STABLE firmware ve sürüm notları](./TA1FM_V1.3.2_STABLE/README.md)** · **[🌐 USB / BLE kontrol panelini aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/)**
+**[📦 V1.3.2 STABLE Release — İndir](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.2)** · [Türkçe sürüm notları](./TA1FM_V1.3.2_STABLE/README.md) · **[🌐 USB / BLE kontrol panelini aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/)**
 
 | Dosya | Kullanım |
 |---|---|
