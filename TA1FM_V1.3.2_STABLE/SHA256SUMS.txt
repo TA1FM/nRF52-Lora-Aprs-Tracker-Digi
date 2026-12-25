@@ -1,0 +1,2 @@
+6d77d7c7ab1a7ce917c17711302c112e59ee53b258e8e9b72e71b2f5f1fe64ae  TA1FM_nrf52_Tracker_v1.3.2_STABLE.uf2
+b42ceb9b4cecd7f6693a7f465a24c098cec2d13ecb24d5eaffce8cf006764ae2  TA1FM_nrf52_Tracker_v1.3.2_STABLE.zip

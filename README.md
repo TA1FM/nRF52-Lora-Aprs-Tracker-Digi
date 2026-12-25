@@ -1,24 +1,22 @@
-# TA1FM nrf52 Lora Aprs Tracker, Digipeater, Aprs Mesajlaşma, WX istasyon, Telemetri - Hepsi Bir Arada 
-## 🧪 Güncel BETA: v1.3.2 BETA5.3 — 19 Aralık 2026
+# TA1FM nrf52 Lora Aprs Tracker, Digipeater, Aprs Mesajlaşma, WX istasyon, Telemetri - Hepsi Bir Arada
+
+## ✅ Güncel kararlı sürüm: V1.3.2 STABLE — 25 Aralık 2026
+
+**[📦 V1.3.2 STABLE firmware ve sürüm notları](./TA1FM_V1.3.2_STABLE/README.md)** · **[🌐 USB / BLE kontrol panelini aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/)**
 
 | Dosya | Kullanım |
 |---|---|
-| [TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.uf2](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.uf2) | USB UF2 bootloader |
-| [TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.zip](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.zip) | Nordic BLE DFU paketi |
-| [TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.hex](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.hex) | Intel HEX — uyumlu programlayıcı ile |
+| [USB UF2](./TA1FM_V1.3.2_STABLE/TA1FM_nrf52_Tracker_v1.3.2_STABLE.uf2?raw=true) | Uyumlu UF2 bootloader |
+| [BLE DFU ZIP](./TA1FM_V1.3.2_STABLE/TA1FM_nrf52_Tracker_v1.3.2_STABLE.zip?raw=true) | Nordic DFU uygulaması |
 
-**BETA5.3 yenilikleri:**
-- BME280 / BMP280 otomatik sensör algılama (I2C 0x76 / 0x77). BMP280 ile sıcaklık ve basınç; BME280 ile ayrıca nem. Sensör yoksa pil telemetrisi korunur.
-- Park sembolünde APRS overlay desteği: örneğin `confirm parksymbol P>`.
-- BETA5.1 RF hata kurtarma sistemi ve `radio?` teşhis komutu korunur.
-- Sensör durumunu `b` ile sorgulayın; sensör tipi değiştiğinde telemetri kanal tanımlarını `telem defs` ile yeniden gönderin.
-- Bu bir test sürümüdür; v1.3.1 kararlı sürüm korunmaktadır. ZIP dosyasını UF2 sürücüsüne kopyalamayın. BETA5.3 için [güncel USB/BLE panelini](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/) kullanın. Panel doğrulama testleri başarılıdır; fiziksel cihaz testi ayrıca yapılmalıdır.
+BETA6 saha testleri sonrası kararlı sürüme geçildi. BLE PIN eşleştirmesi (sabit/rastgele/kapalı), FRAME1 veri bütünlüğü, SX1262/SX1268 ve OLED otomatik algılama, BME280/BMP280, RF hata kurtarma ve park sembolü overlay desteği korunur. Yüklemeden önce ayar yedeği alın; E22-400M30S 1 W ayrı deneysel donanımdır.
 
-## Güncel kararlı sürüm v1.3.1 - 28.11.2026
+Önceki firmware kullananlar için [eski USB/BLE paneli](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/BETA/TA1FM_Tracker_Control_Panel_v1.3.2_BETA5.3.html) erişilebilir kalır.
 
-** [ v1.3.1 SON sürümünü indir](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.1)**
-**[Güncel Birleşik Kontrol Panelini Aç (BETA5.3 uyumlu)](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/)**
+## Önceki sürümler
 
+- [v1.3.1 STABLE](https://github.com/TA1FM/nRF52-Lora-Aprs-Tracker-Digi/releases/tag/v1.3.1)
+- [v1.3.2 BETA5.3 UF2](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.uf2) · [BLE DFU ZIP](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.zip) · [HEX](./TA1FM_nrf52_Tracker_v1.3.2_BETA5.3.ino.hex)
 
 ## 🚀 Önceki versiyonlardaki özelliklere ilave edilen Başlıca Özellikler
 ## Oled Ekran ve  Lora Chip Seçimi Desteği!
@@ -32,7 +30,7 @@
 
 **Firmware dosyaları GitHub Releases → Assets bölümünde:**  `TA1FM_nrf52_Tracker_v1.3.0_STABLE.ino.uf2`, `TA1FM_nrf52_Tracker_v1.3.0_STABLE.ino.zip` (BLE DFU paketi). **ZIP dosyasını UF2 sürücüsüne kopyalamayın.**
 
-### 🌐 Güncel uyumlu USB / BLE kontrol paneli
+### 🌐 v1.3.0 için arşiv USB / BLE kontrol paneli
 
 **[TA1FM v1.3.0 birleşik kontrol panelini aç](https://ta1fm.github.io/TA1FM-nrf52-Aprs-Tracker-Configurator/BETA/TA1FM_Tracker_Control_Panel_v1.3.0_BETA2.html)**
 
@@ -44,7 +42,7 @@ Panelin dosya adında **BETA2** bulunması, panelin geliştirme revizyonunu ifad
 - **Sabit DIGI:** WIDE1/WIDE2 yol tekrarları, sabit konum beacon'ı; **internet iGate değildir**.
 - **Mesajlaşma:** USB/BLE APRS mesajları, ACK ve sınırlı tekrar, son **3 gelen mesaj RAM'de** (yeniden başlatmada silinir); OLED'de en çok **6 kalıcı hazır mesaj**.
 - **Bildirim:** Cihaza adresli yeni mesajda isteğe bağlı aktif buzzer ve **15/30/60 saniye** OLED uyandırma.
-- **Telemetri:** `telem on` ile Base91 pil voltajı; sağlıklı BME280 varsa sıcaklık/nem/basınç da eklenir. **Sensör yoksa pil telemetrisi devam eder, sahte hava verisi gönderilmez.** `telem defs` sensör durumuna uygun APRS tanımlarını gönderir.
+- **Telemetri:** `telem on` ile Base91 pil voltajı; sağlıklı BME280 varsa sıcaklık/nem/basınç, BMP280 varsa sıcaklık/basınç da eklenir. **Sensör yoksa pil telemetrisi devam eder, sahte hava verisi gönderilmez.** `telem defs` sensör durumuna uygun APRS tanımlarını gönderir.
 - **OLED:** SH1106/SSD1306; **SYSTEM STATUS** ve fiziksel OLED menüsünden çift onaylı **DFU MODE**.
 - **Donanım ve ayarlar:** nRF52840 MiniMesh pin düzeni, SX1262/SX1268 seçimi, 433.775 MHz LoRa APRS; Direct Flash A/B kalıcı ayarlar.
 - **Güncelleme:** Uyumlu bootloader ile USB UF2 veya Android Nordic BLE DFU ZIP. Web paneli DFU modunu başlatır; **ZIP'i web tarayıcısından aktarmak yerine Nordic DFU uygulamasını kullanın**.
@@ -61,7 +59,7 @@ Panelin dosya adında **BETA2** bulunması, panelin geliştirme revizyonunu ifad
 
 ## 📁 Önceki sürümler / Archive
 
-Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır. **Kararlı firmware için v1.3.1 Release dosyalarını kullanın; BETA5.3 test dosyaları yukarıdadır.** GitHub tarafından sunulan kaynak arşivi ile BLE DFU ZIP aynı şey değildir.
+Eski v1.2.0 STABLE ve v0.9.x dosyaları/rehberleri arşiv olarak korunmaktadır. **Güncel kurulum için V1.3.2 STABLE dosyalarını kullanın; eski sürümler arşiv olarak korunur.** GitHub tarafından sunulan kaynak arşivi ile BLE DFU ZIP aynı şey değildir.
 
 ## 🛠️ TA1FM nRF52 LoRa APRS Tracker & Digi — PCB V1.0
 
